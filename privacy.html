@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorador Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+         max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; color: #1a1a2e; background: #fff; }
+  h1 { font-size: 1.8rem; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 32px; }
+  .meta { color: #666; margin-top: 0; }
+  a { color: #4a4e9e; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #14141f; color: #e6e6f0; }
+    .meta { color: #a0a0b8; }
+    a { color: #9a9ac9; }
+  }
+</style>
+</head>
+<body>
+<h1>Explorador Privacy Policy</h1>
+<p class="meta">Effective date: November 28, 2026</p>
+
+<p>Explorador is a mobile app that starts with a fogged map and reveals it as you physically
+explore the world. This policy explains what information the app collects, how it is used, and
+the choices you have. "We" means Explorador App, the developer of Explorador.</p>
+
+<h2>1. Information we collect</h2>
+<p><strong>Account information.</strong> When you create an account we collect your email address and
+a password. Passwords are handled by our authentication provider (Supabase) and stored only as a
+salted hash. We also store the date your account was created and your plan (currently "free").</p>
+<p><strong>Exploration data.</strong> As you explore, the app records which map cells you have visited.
+A cell is a hexagon roughly 50 meters (about 165 feet) across. For each cell we store its
+identifier, the coordinates of its center, the time you first and last visited it, and how many
+times you have visited it. This data is stored on your device and, if you have an account, backed up to our servers
+so you can restore it on a new device.</p>
+<p><strong>What we do not collect.</strong> We do not store a continuous GPS trail or your exact coordinates.
+We do not collect your contacts, photos, advertising identifier, or analytics about how you use the app.</p>
+
+<h2>2. How location is used</h2>
+<p>Explorador asks for access to your device's precise location so it can work out which cell you are
+in. Your raw location is used on your device to identify that cell; only the cell is saved. Location is
+read while the app is open. If you tap <em>Start exploring</em>, the app keeps recording cells while
+your screen is off or the app is in the background, and Android shows a persistent notification for as
+long as this is active. Tap <em>Stop exploring</em> to end it. You can withdraw location permission at any
+time in your device settings, after which the app cannot reveal new areas.</p>
+
+<h2>3. How we use information</h2>
+<ul>
+  <li>To show your explored map and keep it in sync across your devices.</li>
+  <li>To create and secure your account and send account emails, such as email confirmation.</li>
+  <li>To keep the service working and to prevent abuse.</li>
+</ul>
+<p>We do not sell your information, and we do not use it for advertising.</p>
+
+<h2>4. Who else processes your data</h2>
+<ul>
+  <li><strong>Supabase</strong> provides our authentication, database, and server functions. Your account
+  information and synced exploration data are stored on Supabase's infrastructure.</li>
+  <li><strong>OpenFreeMap</strong> provides the map tiles. When the map loads, the tile server receives your
+  IP address and the map areas requested, as any web request would.</li>
+  <li><strong>Google Play services</strong> on your Android device supplies location readings to the app.
+  This is part of your operating system and is governed by Google's own policies.</li>
+</ul>
+<p>We may disclose information if required by law.</p>
+
+<h2>5. Retention and deletion</h2>
+<p>We keep your account and synced data until you delete your account. You can delete it at any time
+inside the app: open the menu (☰) and choose <em>Delete account</em>. This permanently removes your
+account, profile, and all synced exploration data from our servers. Copies held in routine backups by
+our hosting provider may persist for a short period before being overwritten. Data stored on your device is removed when you
+sign out, delete your account, or uninstall the app.</p>
+
+<h2>6. Security</h2>
+<p>Data is sent over encrypted connections. Our database is configured so that each user can access
+only their own records. No system is perfectly secure, but we work to protect your information.</p>
+
+<h2>7. Children</h2>
+<p>Explorador is not directed to children under 13 (or the minimum age in your country), and we do not
+knowingly collect information from them. If you believe a child has created an account, contact us and
+we will delete it.</p>
+
+<h2>8. Your choices and rights</h2>
+<p>You can delete your account in the app, change location permission in your device settings, or
+contact us to ask about, correct, or delete your information. Depending on where you live, you may
+have additional rights under local law, and we will honor valid requests.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>We may update this policy as the app changes, for example when we add new sign-in options or
+paid plans. We will update the effective date above and, for material changes, notify you in the app.</p>
+
+<h2>10. Contact</h2>
+<p>Explorador App<br>
+<a href="mailto:info.exploradorapp@gmail.com">info.exploradorapp@gmail.com</a></p>
+</body>
+</html>
